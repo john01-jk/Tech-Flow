@@ -1,35 +1,54 @@
-# v0-tech-flow-portfolio
+# 🚀 Tech Flow Cover
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+## 🌐 Acesse o Projeto
 
-## Built with v0
+Visualize o site online:
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+🔗 https://v0-tech-flow-cover.vercel.app
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_4s3UCvFpWU4ur1D3shQxN6x3Rwd0)
+---
 
-## Getting Started
+## 📖 Sobre o Projeto
 
-First, run the development server:
+**Tech Flow Cover** é uma landing page moderna desenvolvida para apresentar projetos, tecnologias e experiências na área de desenvolvimento de software.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+O site funciona como um **portfólio digital**, permitindo exibir projetos, stacks de tecnologia e informações profissionais de forma organizada e visualmente atraente.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A interface foi criada seguindo princípios modernos de **UI/UX**, priorizando performance, responsividade e clareza na navegação.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-## Learn More
+## 🎯 Objetivo
 
-To learn more, take a look at the following resources:
+O objetivo do projeto é:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+- Demonstrar habilidades em desenvolvimento web
+- Criar um portfólio profissional online
+- Apresentar projetos e experiências técnicas
+- Servir como base para oportunidades de freelancing e carreira em tecnologia
 
-<a href="https://v0.app/chat/api/kiro/clone/john01-jk/v0-tech-flow-portfolio" alt="Open in Kiro"><img src="https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true" /></a>
+---
+
+## ✨ Funcionalidades
+
+- Página inicial com apresentação profissional
+- Seção de **projetos desenvolvidos**
+- Layout moderno e responsivo
+- Navegação simples e intuitiva
+- Design otimizado para desktop e dispositivos móveis
+- Estrutura organizada para fácil manutenção
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+Este projeto foi desenvolvido utilizando tecnologias modernas do ecossistema web:
+
+- **HTML5**
+- **CSS3**
+- **JavaScript**
+- **React / Next.js**
+- **Tailwind CSS**
+- **Vercel (Deploy)**
+
+
