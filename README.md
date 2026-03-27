@@ -4,7 +4,7 @@
 
 Visualize o site online:
 
-🔗 [https://v0-tech-flow-cover.vercel.app](https://vm-ubj22bolm9jh13ved3s7ez.vusercontent.net/projetos/dashboard-ecommerce)
+🔗 https://vm-ubj22bolm9jh13ved3s7ez.vusercontent.net/#projetos
 
 ---
 
